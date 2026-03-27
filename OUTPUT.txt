@@ -1,0 +1,43 @@
+CSC 301 - Data Structures: Program Output
+=========================================
+
+---------- QUESTION 1: LINKED LIST OUTPUT ----------
+
+========== Test Set 1: Standard Insertions ==========
+After inserting 10 at head: 10 -> NULL
+After inserting 30 at tail: 10 -> 30 -> NULL
+After inserting 70 at tail: 10 -> 30 -> 70 -> NULL
+After inserting 20 at position 2: 10 -> 20 -> 30 -> 70 -> NULL
+
+========== Test Set 2: Deletions ==========
+After deleting at position 2: 10 -> 30 -> 70 -> NULL
+After deleting 30 by value: 10 -> 70 -> NULL
+
+========== Test Set 3: Exception Handling ==========
+Attempting to delete at position 10...
+
+[ERROR] Caught an exception: Position exceeds list length when trying to delete at position 10
+
+====================================================
+Program continues safely after exception handling...
+
+
+---------- QUESTION 2: RECURSION ----------
+
+========== Binary Search ==========
+Search for 23: Index 5
+Search for 2: Index 0
+Search for 100: Index -1
+Search in empty array: -1
+
+========== Factorial ==========
+Enter a non-negative integer (max 20): 20
+The factorial of 20 is: 2432902008176640000
+
+========== Fibonacci Sequence ==========
+Enter the term number to find in Fibonacci sequence: 40
+The first 40 terms are: 0 1 1 2 3 5 8 13 21 34 55 89 144 233 377 610 987 1597 2584 4181 6765 10946 17711 28657 46368 75025 121393 196418 317811 514229 832040 1346269 2178309 3524578 5702887 9227465 14930352 24157817 39088169 63245986 
+
+========== String Reversal ==========
+Enter a string to reverse: Good morning
+gninrom dooG

@@ -1,0 +1,15 @@
+# IDEs
+.vscode/
+
+# Compiled Binaries (Add the names of your output files here)
+binary_search
+factorial
+fibonacci
+linked_list
+string_reversal
+question_1
+
+# Common extensions
+*.exe
+*.out
+*.o
